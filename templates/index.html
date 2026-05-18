@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimplifIQ AI Automation</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-black to-gray-900 min-h-screen flex items-center justify-center text-white">
+
+    <div class="bg-white text-black p-10 rounded-2xl shadow-2xl w-full max-w-lg">
+
+        <h1 class="text-4xl font-bold mb-2">
+            AI Lead Audit Generator
+        </h1>
+
+        <p class="text-gray-600 mb-8">
+            Generate personalized AI-powered business audits instantly.
+        </p>
+
+        <form
+            action="/submit"
+            method="POST"
+            class="space-y-5"
+            onsubmit="showLoading()"
+        >
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Full Name"
+                required
+                class="w-full p-4 border rounded-xl outline-none focus:ring-2 focus:ring-black"
+            >
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Work Email"
+                required
+                class="w-full p-4 border rounded-xl outline-none focus:ring-2 focus:ring-black"
+            >
+
+            <input
+                type="text"
+                name="company"
+                placeholder="Company Name"
+                required
+                class="w-full p-4 border rounded-xl outline-none focus:ring-2 focus:ring-black"
+            >
+
+            <input
+                type="text"
+                name="website"
+                placeholder="Company Website"
+                required
+                class="w-full p-4 border rounded-xl outline-none focus:ring-2 focus:ring-black"
+            >
+
+            <input
+                type="text"
+                name="industry"
+                placeholder="Industry"
+                required
+                class="w-full p-4 border rounded-xl outline-none focus:ring-2 focus:ring-black"
+            >
+
+            <button
+                id="submitBtn"
+                class="w-full bg-black text-white p-4 rounded-xl hover:bg-gray-800 transition"
+            >
+                Generate AI Audit
+            </button>
+
+        </form>
+
+        <div
+            id="loading"
+            class="hidden mt-6 text-center"
+        >
+            <p class="font-semibold">
+                Generating personalized audit...
+            </p>
+
+            <p class="text-sm text-gray-500 mt-2">
+                Researching company, analyzing positioning, and preparing PDF.
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+        function showLoading() {
+
+            document.getElementById("loading")
+                .classList.remove("hidden")
+
+            document.getElementById("submitBtn")
+                .disabled = true
+        }
+    </script>
+
+</body>
+
+</html>
