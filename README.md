@@ -1,4 +1,4 @@
-# SimplifIQ - AI Lead Automation System
+#  AI Lead Automation System
 
 An AI-powered lead intake and business audit automation platform built using Flask, Groq LLMs, and automated PDF/email workflows.
 
